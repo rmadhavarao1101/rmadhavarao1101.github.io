@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Upgrading the OEM 24ai Repository From 19c to Oracle AI Database 26ai"
+title: "Upgrading the OEM 24ai Repository From 19c to Oracle AI Database 26ai using AutoUpgrade"
 date: 2026-12-09
 ---
 
